@@ -1,0 +1,5 @@
+name_tool=Cyb3rtech Tool
+version_tool=1.0.5
+coding_tool=Python / Batch
+creator=Negro
+discord_server=discord.gg/https://discord.gg/UVUzUZcDVB
